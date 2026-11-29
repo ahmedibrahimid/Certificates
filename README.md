@@ -14,7 +14,7 @@ An index of my professional training in remote sensing, SAR/InSAR, GIS and Earth
 
 | Date | Certificate | Issuer | Field | Skills | Credential |
 | --- | --- | --- | --- | --- | --- |
-| 2026-07 | Harnessing NISAR: Next-Generation Radar Observations for Earth Applications | NASA ARSET | [PDF](certificates/sar-insar/2026-07_nasa-arset_harnessing-nisar-earth-applications.pdf) |
+| 2026-07 | Harnessing NISAR: Next-Generation Radar Observations for Earth Applications | NASA ARSET | SAR/InSAR | NISAR data access, SAR visualization, deformation monitoring | [PDF](certificates/sar-insar/2026-07_nasa-arset_harnessing-nisar-earth-applications.pdf) |
 | 2026-06 | **Beyond the Fringe: Pushing the Boundaries of Precision in Earth Observation**<br>Advanced interferometric SAR techniques for high-precision Earth observation measurements. | ESGRS | InSAR | InSAR · Interferometry · Deformation Monitoring · Earth Observation | [PDF](certificates/sar-insar/2026-06_esgrs_beyond-the-fringe-precision-earth-observation.pdf) |
 | 2025-11 | **Processing SAR Data in ArcGIS Notebooks**<br>Processing and analysis of synthetic aperture radar imagery inside ArcGIS Notebooks. | Esri | SAR Processing | SAR · ArcGIS Notebooks · Python · Radar Image Processing | 🔗 [Verify](https://www.esri.com/training/TrainingRecord/Certificate/ahmedibrahimid/685c013206a54afbd23506df/-120) |
 | 2024-12 | **Exploring the effectiveness of land subsidence in Ras El-Bar city using InSAR Technique**<br>Three-month training project at NARSS applying InSAR to land subsidence in Ras El-Bar city. | NARSS | InSAR | InSAR · Land Subsidence · SAR Data Processing · Applied Research | [PDF](certificates/sar-insar/2024-12_narss_land-subsidence-ras-el-bar-insar.pdf) |
