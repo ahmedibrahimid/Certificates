@@ -1,0 +1,45 @@
+name: Update certificate count
+
+on:
+  push:
+    paths: ['README.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Count certificates and update README
+        run: |
+          python3 - <<'EOF'
+          import re
+          text = open('README.md', encoding='utf-8').read()
+          certs_part = re.split(r'(?im)^#+\s*professional experience', text)[0]
+          rows = re.findall(r'(?m)^\|\s*\d{4}-\d{2}\s*\|.*$', certs_part)
+          total = len(rows)
+          issuers, online = set(), 0
+          for row in rows:
+              cells = [c.strip() for c in row.strip().strip('|').split('|')]
+              issuers.add(cells[2])
+              if '.pdf' not in cells[-1].lower():
+                  online += 1
+          pdf = total - online
+          line = (f"{total} certificates across {len(issuers)} issuers — "
+                  f"{online} with an online verification link, {pdf} PDF only.")
+          new = re.sub(r'<!-- CERT_SUMMARY -->.*?<!-- /CERT_SUMMARY -->',
+                       f'<!-- CERT_SUMMARY -->{line}<!-- /CERT_SUMMARY -->',
+                       text, flags=re.S)
+          open('README.md', 'w', encoding='utf-8').write(new)
+          print(line)
+          EOF
+
+      - name: Save the new count
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git commit -am "Update certificate summary" && git push)
