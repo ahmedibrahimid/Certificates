@@ -1,7 +1,6 @@
 # Professional Certificates
 
 **Ahmed Ibrahim** 
-
    Geospatial Specialist & M.Sc. candidate — SAR/InSAR Remote Sensing, Earth Observation & GIS
 
 [LinkedIn](https://linkedin.com/in/ahmedibrahimid)
