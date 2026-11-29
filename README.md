@@ -8,7 +8,7 @@ An index of my professional training in remote sensing, SAR/InSAR, GIS and Earth
 
 > This file is generated from `metadata/certificates.csv` by `scripts/generate_readme.py`. Do not hand-edit it — see [Maintaining this index](#maintaining-this-index).
 
-**21 certificates** across **8 issuers** — **9** with an online verification link, **12** PDF only.
+**22 certificates** across **8 issuers** — **9** with an online verification link, **13** PDF only.
 
 ### SAR/InSAR
 
